@@ -1,3 +1,12 @@
 [submodule "Individual-Dissertation-Single-Honours"]
 	path = Individual-Dissertation-Single-Honours
 	url = https://github.com/Denise-y/Individual-Dissertation-Single-Honours.git
+[submodule "birthday-cake"]
+	path = birthday-cake
+	url = https://github.com/Denise-y/birthday-cake.git
+[submodule "christmas-tree"]
+	path = christmas-tree
+	url = https://github.com/Denise-y/christmas-tree.git
+[submodule "yican"]
+	path = yican
+	url = https://github.com/Denise-y/yican.git
